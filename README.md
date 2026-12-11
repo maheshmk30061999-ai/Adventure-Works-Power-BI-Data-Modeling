@@ -12,7 +12,7 @@
 
 [![Download Project](https://img.shields.io/badge/Download_Project-0078D4?style=for-the-badge&logo=github&logoColor=white)](./DataModeling.pbix)
 
-[![View Dataset](https://img.shields.io/badge/View_Dataset-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](./datasets/)
+[![View Dataset](https://img.shields.io/badge/View_Dataset-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](./Adventure-Works-Sales-Data.xlsx,Adventure-Works-Product-Category)
 
 [![View Data Model](https://img.shields.io/badge/View_Data_Model-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](./Model_view.png)
 
