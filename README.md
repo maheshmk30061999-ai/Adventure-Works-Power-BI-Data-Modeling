@@ -96,7 +96,7 @@ Adventure-Works-Power-BI-Data-Modeling/
 
 ## 📷 Data Model Preview
 
-![Data Model](screenshots/data-model.png)
+![Data Model](Model_view.png)
 
 ## 🚀 How to Run
 
