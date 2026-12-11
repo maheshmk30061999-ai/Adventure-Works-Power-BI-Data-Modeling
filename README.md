@@ -89,7 +89,7 @@ The data model supports future analysis of:
 Adventure-Works-Power-BI-Data-Modeling/
 │
 ├── README.md
-├── DataModeling_ASSN.pbix
+├── DataModeling.pbix
 └── Module 4/
     ├── Adventure-Works-Sales-Data.xlsx
     └── Adventure-Works-Product-Categories.xlsx
@@ -102,7 +102,7 @@ Adventure-Works-Power-BI-Data-Modeling/
 
 1. Clone or download this repository.
 2. Install Microsoft Power BI Desktop.
-3. Open the DataModeling_ASSN.pbix file.
+3. Open the DataModeling.pbix file.
 4. Update the dataset source paths if required.
 5. Refresh the data.
 6. Navigate to Model View to explore the data model.
