@@ -1,9 +1,20 @@
 # 📊 Adventure Works – Power BI Data Modeling
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Data Modeling](https://img.shields.io/badge/Data_Modeling-0078D4?style=for-the-badge)
-![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-orange?style=for-the-badge)
+# 📊 Adventure Works – Power BI Data Modeling
+
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://www.microsoft.com/en-us/power-platform/products/power-bi)
+
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
+
+[![Data Modeling](https://img.shields.io/badge/Data_Modeling-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand)
+
+[![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-FF6F00?style=for-the-badge)](https://learn.microsoft.com/en-us/power-bi/)
+
+[![Download Project](https://img.shields.io/badge/Download_Project-0078D4?style=for-the-badge&logo=github&logoColor=white)](./DataModeling.pbix)
+
+[![View Dataset](https://img.shields.io/badge/View_Dataset-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](./datasets/)
+
+[![View Data Model](https://img.shields.io/badge/View_Data_Model-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](./Model_view.png)
 
 ## 📌 Project Overview
 
